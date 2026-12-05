@@ -1,4 +1,6 @@
-Análisis de Movilidad Urbana y Productividad Económica en Latinoamérica
+Análisis de Movilidad Urbana y Productividad Económica en Latinoamérica.
+
+
 Descripción del proyecto
 Este proyecto analiza la relación entre indicadores de movilidad urbana y variables económicas en ciudades latinoamericanas durante 2024.
 
